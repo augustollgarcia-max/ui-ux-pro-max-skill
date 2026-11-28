@@ -1,0 +1,223 @@
+/* Identidade Vértice compartilhada pela página institucional, agenda e cosméticos. */
+.vertice-claro {
+  color-scheme: light;
+  --fundo: #f5efe6;
+  --marfim: #fffcf7;
+  --branco: #fff;
+  --areia: #ebe0d0;
+  --borda: #d8c9b7;
+  --texto: #26221e;
+  --texto-suave: #625950;
+  --azul: #0a1127;
+  --azul-acao: #101c38;
+  --dourado: #d5b26e;
+  --dourado-escuro: #765521;
+  --erro: #9a3232;
+  --sucesso: #285b3c;
+  --white: var(--texto);
+  --sub: var(--texto-suave);
+  --muted: var(--texto-suave);
+  --border: var(--borda);
+  --line: var(--borda);
+  --gold: var(--dourado);
+  --gold3: var(--dourado-escuro);
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+.vertice-claro :is(a, button, input, select, summary):focus-visible {
+  outline: 3px solid var(--azul-acao);
+  outline-offset: 3px;
+}
+
+.vertice-claro :is(.eyebrow, .sol-n, .sol small, .card small, .app .conceito, .pbody small, .ag-num),
+.vertice-claro .passos li::before {
+  color: var(--dourado-escuro);
+}
+
+.vertice-claro .nav {
+  background: var(--marfim);
+  border-bottom: 1px solid var(--borda);
+  box-shadow: 0 -2px 0 var(--azul) inset;
+}
+
+.vertice-claro :is(.links, .links a:hover, .vlink, .pact, .back, .foot a, button.link) {
+  color: var(--azul-acao);
+}
+
+.vertice-claro .links a:hover,
+.vertice-claro .marca-destaque,
+.vertice-claro .marca-link {
+  text-decoration: underline;
+  text-decoration-color: var(--dourado-escuro);
+  text-underline-offset: .28em;
+}
+
+.vertice-claro .cta.primary {
+  background: var(--azul-acao);
+  color: var(--branco);
+  box-shadow: none;
+}
+
+.vertice-claro .cta.outline {
+  background: var(--marfim);
+  border-color: var(--azul-acao);
+  color: var(--azul-acao);
+  box-shadow: none;
+}
+
+.vertice-claro :is(.city-button, .menu, .city-search, .gate input, .sim .num) {
+  background: var(--marfim);
+  color: var(--texto);
+  border-color: var(--borda);
+}
+
+.vertice-claro .menu { box-shadow: 0 18px 46px #26221e1c; }
+.vertice-claro :is(.city-button small, .city-button b, .option small) { color: var(--dourado-escuro); }
+.vertice-claro .option { color: var(--texto); }
+.vertice-claro :is(.option:hover, .option.sel) { background: var(--areia); }
+
+.vertice-claro .hero { background: var(--fundo); border-color: var(--borda); }
+.vertice-claro .hero::before { content: none; }
+.vertice-claro .hero h1 { color: var(--azul); }
+.vertice-claro :is(.hero h1 em, h2 em, .sig .mini, .crumb strong) { color: var(--dourado-escuro); }
+.vertice-claro .hero p { color: var(--texto-suave); }
+.vertice-claro .sig {
+  background: var(--marfim);
+  border: 1px solid var(--borda);
+  border-inline-start-color: var(--azul-acao);
+  box-shadow: none;
+}
+.vertice-claro .crumb { background: var(--areia); color: var(--texto-suave); border-color: var(--borda); }
+
+.faixa-marcas {
+  background: var(--marfim);
+  border-block-end: 1px solid var(--borda);
+}
+.faixa-marcas ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  list-style: none;
+  margin: auto;
+  padding-block: 18px;
+}
+.faixa-marcas li {
+  color: var(--texto-suave);
+  font-size: .78rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.vertice-claro .sol-bolas {
+  align-content: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  max-width: none;
+}
+.vertice-claro .marca-link {
+  align-items: center;
+  color: var(--azul);
+  display: inline-flex;
+  font-size: .78rem;
+  font-weight: 650;
+  min-height: 44px;
+  text-decoration-thickness: 1px;
+}
+.vertice-claro .marca-link:hover { color: var(--dourado-escuro); }
+
+.vertice-claro :is(.section.alt, .inv, .ag-hero, .foot) {
+  background: var(--areia);
+  border-color: var(--borda);
+}
+.vertice-claro :is(.card, .sol, .app, .lista, .passos li, .gate, .topicos span, .plano, .sim, .res, details.avanc,
+                   .terr .t, .pcard, .empty, .profile .foto, .contato, ul.work li, .ag-card, .ag-passos div, .ag-niveis span) {
+  background: var(--marfim);
+  border-color: var(--borda);
+  box-shadow: none;
+}
+.vertice-claro :is(.plano.dest, .terr .t.sel) {
+  border-color: var(--azul-acao);
+  background: var(--fundo);
+}
+.vertice-claro :is(.card p, .sol li, .app p, .lista li, .passos span, .topicos span, .plano dt, .res dt, .res .msg,
+                   .terr span, .faq p, .pbody p, .pact.pending, .empty p, .inv p, ul.work li span, .foot, .ag-lista li, .ag-hora span) {
+  color: var(--texto-suave);
+}
+.vertice-claro :is(.plano dd, .res dd, .res .big, details.avanc summary, .foot strong) { color: var(--azul); }
+.vertice-claro :is(.chip, .pill, .tab, .sim .chipsel button) {
+  background: var(--fundo);
+  color: var(--azul-acao);
+  border-color: var(--borda);
+}
+.vertice-claro :is(.tab.active, .tab:hover, .sim .chipsel button[aria-pressed="true"]) {
+  background: var(--azul-acao);
+  color: var(--branco);
+  border-color: var(--azul-acao);
+}
+.vertice-claro :is(.plano dl div, .res dl div, .faq details, .pact) { border-color: var(--borda); }
+.vertice-claro :is(.gate .erro, .res .big.neg) { color: var(--erro); }
+.vertice-claro .gate .erro.ok { color: var(--sucesso); }
+.vertice-claro .aberto { background: #e9f1e9; border-color: #8aab93; color: var(--sucesso); }
+.vertice-claro .sim input[type="range"] { accent-color: var(--azul-acao); }
+.vertice-claro :is(.portrait, .pcard.beauty .portrait) { background: var(--areia); }
+.vertice-claro :is(.portrait span, .profile .foto b) { color: var(--dourado-escuro); }
+.vertice-claro .portrait small { color: var(--branco); background: var(--azul); }
+
+@media (prefers-reduced-motion: reduce) {
+  html:has(.vertice-claro) { scroll-behavior: auto; }
+  .vertice-claro :is(.card, .pcard) { transition: none; }
+  .vertice-claro :is(.card, .pcard):hover { transform: none; }
+  .vertice-claro #privado { animation: none; }
+}
+
+/* O lettering branco é parte da arte oficial. A base escura acompanha apenas a assinatura. */
+.vertice-claro a.brand .logo-oficial,
+.vertice-claro .ag-marca .logo-oficial,
+.vertice-claro .logo-rodape,
+.vertice-claro .sig-logo {
+  background: var(--azul);
+  border-radius: 4px;
+  object-fit: contain;
+  padding: 5px 10px;
+}
+.vertice-claro .sig-logo { padding: 14px; }
+
+.vertice-claro .vx-ag { background: #0a112777; }
+.vertice-claro .vx-ag .vx-ag-box {
+  background: var(--marfim);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+.vertice-claro .vx-ag :is(p, label, .micro) { color: var(--texto-suave); }
+.vertice-claro .vx-ag .eb { color: var(--dourado-escuro); }
+.vertice-claro .vx-ag .erro { color: var(--erro); }
+.vertice-claro .vx-ag :is(input, select, textarea, .vx-ag-x, .vx-ag-horas button, .vx-ag-niveis button) {
+  background: var(--branco);
+  border-color: var(--borda);
+  color: var(--texto);
+}
+.vertice-claro .vx-ag :is(.enviar, .vx-ag-niveis button[aria-checked="true"], .vx-ag-horas button[aria-pressed="true"]) {
+  background: var(--azul-acao);
+  color: var(--branco);
+  box-shadow: none;
+}
+
+/* O aviso compartilhado chega com estilos inline. Seus eventos continuam no script original. */
+.vertice-claro #hair-consent {
+  background: var(--marfim) !important;
+  color: var(--texto) !important;
+  border-color: var(--borda) !important;
+  box-shadow: 0 -8px 24px #26221e14 !important;
+}
+.vertice-claro #hair-consent a { color: var(--dourado-escuro) !important; }
+.vertice-claro #hair-consent [data-c="0"] {
+  border-color: var(--azul-acao) !important;
+  color: var(--azul-acao) !important;
+}
+.vertice-claro #hair-consent [data-c="1"] {
+  background: var(--azul-acao) !important;
+  color: var(--branco) !important;
+}
