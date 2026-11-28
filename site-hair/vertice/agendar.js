@@ -73,7 +73,7 @@
       + '.vx-ag input,.vx-ag select,.vx-ag textarea{width:100%;box-sizing:border-box;min-height:48px;border-radius:14px;border:1px solid #ffffff2e;background:#ffffff0f;color:#fff;font:16px Inter,system-ui,sans-serif;padding:12px 14px}'
       + '.vx-ag select option{color:#111}.vx-ag-x{float:right;width:44px;height:44px;border-radius:999px;border:1px solid #ffffff2e;background:transparent;color:#fff;font-size:24px;cursor:pointer}'
       + '.vx-ag-horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px}.vx-ag-horas button{min-height:44px;border-radius:999px;border:1px solid #ffffff2e;background:#ffffff0d;color:#fff;font:600 14px Inter,system-ui,sans-serif;cursor:pointer}'
-      + '.vx-ag-nota{border-left:2px solid #d5b26e;padding:2px 0 2px 12px;color:#f1d49f!important}'
+      + '.vx-ag-nota{border-left:2px solid #d5b26e;padding:2px 0 2px 12px;color:var(--gold3,#f1d49f)}'
       + '.vx-ag-niveis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.vx-ag-niveis button{min-height:44px;border-radius:999px;border:1px solid #ffffff2e;background:#ffffff0d;color:#fff;font:600 13px Inter,system-ui,sans-serif;cursor:pointer;padding:0 6px}'
       + '.vx-ag-niveis button[aria-checked="true"],.vx-ag-horas button[aria-pressed="true"]{background:linear-gradient(110deg,#e3bf7e,#c79c5c);color:#111629;border-color:transparent}'
       + '.vx-ag .erro{color:#ffb4a8;font-size:13px;margin:10px 0 0}.vx-ag .enviar{width:100%;margin-top:16px;min-height:52px;border:0;border-radius:999px;background:linear-gradient(110deg,#e3bf7e,#c79c5c);color:#111629;font:600 16px -apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff8c,0 10px 28px -10px #d5b26ebf}'
@@ -95,7 +95,7 @@
       + '<label for="vx-ag-nome">Seu nome</label><input id="vx-ag-nome" name="nome" autocomplete="given-name" maxlength="60" required>'
       + '<label for="vx-ag-zap">WhatsApp com DDD</label><input id="vx-ag-zap" name="zap" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(16) 90000-0000" maxlength="16" required>'
       + '<p class="erro" role="alert" hidden></p><button class="enviar" type="submit">Pedir este horário</button>'
-      + '<p class="micro">O horário é confirmado depois da reserva. Seus dados não são vendidos. <a href="/privacidade" style="color:#e9d6b2">Privacidade</a></p></form></div>';
+      + '<p class="micro">O horário é confirmado depois da reserva. Seus dados não são vendidos. <a href="/privacidade" style="color:var(--gold3,#e9d6b2)">Privacidade</a></p></form></div>';
     d.body.appendChild(janela);
     var f = janela.querySelector('form'), sel = f.elements.dia, grade = janela.querySelector('.vx-ag-horas'), erro = janela.querySelector('.erro'), zap = f.elements.zap;
     janela.addEventListener('click', function(e){ if (e.target === janela || (e.target.closest && e.target.closest('[data-fechar]'))) fechar(); });

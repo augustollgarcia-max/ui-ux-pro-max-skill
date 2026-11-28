@@ -1,0 +1,143 @@
+.pular, .visualmente-oculto {
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  width: 1px;
+}
+.pular:focus {
+  clip-path: none;
+  height: auto;
+  width: auto;
+  z-index: 40;
+  background: var(--marfim);
+  color: var(--azul);
+  padding: 10px;
+}
+
+.cosmeticos-nav .shell { min-height: 76px; }
+.cosmeticos-nav nav { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--azul); font-size: .87rem; }
+.cosmeticos-nav nav a { align-items: center; display: inline-flex; min-height: 44px; }
+.cosmeticos-nav nav a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.cosmeticos-nav .cta.mini { min-height: 44px; white-space: nowrap; }
+
+.capa-cosmeticos { border-block-end: 1px solid var(--borda); }
+.capa-cosmeticos .shell {
+  align-items: center;
+  display: grid;
+  gap: clamp(24px, 5vw, 76px);
+  padding-block: clamp(36px, 7vw, 94px);
+}
+.capa-texto { border-inline-start: 2px solid var(--azul); padding-inline-start: clamp(15px, 3vw, 38px); }
+.capa-texto h1 { color: var(--azul); font-size: clamp(46px, 8vw, 106px); letter-spacing: -.055em; line-height: .93; }
+.capa-texto h1 em { color: var(--dourado-escuro); display: block; font-weight: 400; }
+.capa-texto .lead { font-size: clamp(1.03rem, 2vw, 1.35rem); margin: 24px 0; }
+.capa-cosmeticos figure { margin: 0; min-width: 0; position: relative; }
+.capa-cosmeticos img {
+  aspect-ratio: 5 / 4;
+  background: var(--areia);
+  height: auto;
+  object-fit: cover;
+  object-position: 50% 35%;
+  width: 100%;
+}
+.capa-cosmeticos figcaption { color: var(--texto-suave); font-size: .75rem; margin-block-start: 8px; }
+
+.cosmeticos .shead { gap: 14px; }
+.cosmeticos .shead h2 { color: var(--azul); }
+.cosmeticos .shead .eyebrow { display: block; margin-bottom: 8px; }
+.linha-pro {
+  background: var(--marfim);
+  border: 1px solid var(--borda);
+  border-inline-start-color: var(--azul);
+  padding: clamp(20px, 4vw, 44px);
+}
+.linha-pro > h3, .linha-fiber > h3 { color: var(--azul); font-size: clamp(30px, 4vw, 52px); line-height: 1.12; margin-top: 8px; }
+.linha-fiber { margin-top: clamp(34px, 6vw, 68px); }
+.fichas {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr;
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+.fichas > :is(li, article) {
+  background: var(--branco);
+  border: 1px solid var(--borda);
+  padding: 17px;
+  min-width: 0;
+}
+.fichas :is(h3, h4) { color: var(--azul); font: 500 clamp(1.14rem, 1.8vw, 1.45rem)/1.2 "Playfair Display", Georgia, serif; margin: 0; }
+.fichas small { color: var(--dourado-escuro); display: block; font-size: .75rem; font-weight: 700; margin-bottom: 8px; }
+.fichas p { color: var(--texto-suave); font-size: .88rem; margin: 8px 0 0; }
+.fichas a, .links-catalogo a, .folha a {
+  color: var(--azul-acao);
+  display: inline-block;
+  font-size: .84rem;
+  font-weight: 650;
+  margin-top: 12px;
+  padding: 9px 0;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.links-catalogo { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.fiber-passos { counter-reset: fibra; }
+.fiber-passos > li::before {
+  color: var(--dourado-escuro);
+  content: counter(fibra, decimal-leading-zero);
+  counter-increment: fibra;
+  display: block;
+  font: 400 1.2rem "Playfair Display", Georgia, serif;
+  margin-bottom: 8px;
+}
+.cartela { background: var(--marfim); border: 1px solid var(--borda); margin-top: 20px; }
+.cartela summary { color: var(--azul); cursor: pointer; font-weight: 650; padding: 16px 18px; }
+.cartela-corpo { display: grid; gap: 22px; padding: 4px 18px 20px; }
+.cartela-corpo h4 { color: var(--azul); font: 500 1.2rem "Playfair Display", Georgia, serif; margin: 0 0 8px; }
+.nuances { display: grid; gap: 6px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 142px), 1fr)); list-style: none; margin: 0; padding: 0; }
+.nuances li { border-block-start: 1px solid var(--borda); display: grid; padding: 7px 4px; }
+.nuances strong { color: var(--azul); font-size: .91rem; }
+.nuances span { color: var(--texto-suave); font-size: .78rem; overflow-wrap: anywhere; }
+
+.folha { background: var(--marfim); margin: clamp(16px, 4vw, 38px) auto; width: min(calc(100% - 24px), 760px); padding: clamp(16px, 5vw, 48px); }
+.ficha-acoes { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; border-block-end: 1px solid var(--borda); margin-bottom: 25px; padding-bottom: 12px; }
+.ficha-acoes a { margin: 0; }
+.ficha-logo { display: inline-block; background: var(--azul); padding: 7px 10px; border-radius: 4px; }
+.folha h1 { color: var(--azul); font-size: clamp(32px, 6vw, 50px); line-height: 1.03; }
+.folha h2 { color: var(--azul); font-size: 1.5rem; margin-top: 22px; }
+.folha table { border-collapse: collapse; font-size: .85rem; margin-top: 14px; width: 100%; }
+.folha :is(th, td) { border-block-end: 1px solid var(--borda); padding: 8px; text-align: start; vertical-align: top; }
+.folha thead { background: var(--areia); }
+.folha td small { color: var(--texto-suave); display: block; }
+.folha p, .folha dl { font-size: .85rem; }
+.folha header .lead { font-size: .95rem; }
+.ficha-comercial dl > div { display: flex; flex-wrap: wrap; gap: 3px 20px; justify-content: space-between; }
+.ficha-comercial dd { margin: 0; white-space: nowrap; }
+
+@media (min-width: 560px) {
+  .capa-cosmeticos .shell { grid-template-columns: 1fr 1fr; }
+  .capa-cosmeticos img { aspect-ratio: 5 / 6; }
+  .fichas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .capa-cosmeticos .shell { grid-template-columns: 1fr .89fr; }
+  .fichas-pro, .fiber-passos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .fichas-cor, .outras-linhas { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .cosmeticos-nav .shell { flex-wrap: wrap; padding-block: 8px; gap: 2px 12px; }
+  .cosmeticos-nav nav { order: 3; flex-basis: 100%; gap: 6px 18px; }
+  .cosmeticos-nav .brand { flex: 0 1 170px; order: 1; }
+  .cosmeticos-nav .cta.mini { order: 2; }
+}
+@media print {
+  @page { size: A4; margin: 14mm; }
+  .ficha { background: white; }
+  .ficha-acoes, .ficha-logo { display: none; }
+  .folha { color: black; background: white; margin: 0; padding: 0; width: auto; }
+  .folha header, .folha section, .folha tr { break-inside: avoid; }
+  .folha a { padding: 0; }
+}
+
+.ficha-sequencia { display: grid; gap: 6px; font-size: .85rem; padding-inline-start: 19px; }
