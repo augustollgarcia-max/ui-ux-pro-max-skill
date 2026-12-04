@@ -170,7 +170,7 @@ async function main() {
         const whatsapp = host.getByRole('link', { name: 'Continuar no WhatsApp', exact: true });
         const url = new URL(await whatsapp.getAttribute('href'));
         assert.equal(url.origin, 'https://wa.me');
-        assert.equal(url.pathname, '/5516992558810');
+        assert.equal(url.pathname, '/5516991687977');
         assert.ok(!url.searchParams.get('text').includes('Onde fica'), 'transcript must not be attached');
         await input.fill('<img src=x onerror=alert(1)> cursos');
         await submit.click();
@@ -268,7 +268,7 @@ async function main() {
         contentType: 'application/json',
         body: JSON.stringify(leadReply === 'unavailable' ? { error: 'Mock relay not configured' } : {
           reference: 'HAIR-TEST1234',
-          whatsappUrl: leadReply === 'malicious' ? 'https://example.invalid/collect' : 'https://wa.me/5516992558810?text=Teste',
+          whatsappUrl: leadReply === 'malicious' ? 'https://example.invalid/collect' : 'https://wa.me/5516991687977?text=Teste',
         }),
       });
     });
@@ -307,7 +307,7 @@ async function main() {
     leadReply = 'success';
     await leadSubmit.click();
     await whatsappContinue.waitFor();
-    assert.equal(await whatsappContinue.getAttribute('href'), 'https://wa.me/5516992558810?text=Teste');
+    assert.equal(await whatsappContinue.getAttribute('href'), 'https://wa.me/5516991687977?text=Teste');
     assert.ok((await leadStatus.innerText()).includes('HAIR-TEST1234'));
     assert.equal(leadRequests.length, 2);
     const payload = leadRequests[0];

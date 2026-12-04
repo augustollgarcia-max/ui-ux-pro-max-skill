@@ -46,7 +46,7 @@ function createLeadHandler({env=process.env,fetcher=fetch,now=Date.now}={}){
    const received=await r.json();
    if(received?.accepted!==true||received.crmStored!==true||received.notificationQueued!==true||received.eventId!==data.eventId||typeof received.reference!=='string'||!/^HAIR-[a-zA-Z0-9-]{6,64}$/.test(received.reference))return send(503,'Confirmação do atendimento indisponível.');
    const text=`Olá! Vim do site da HAIR. Minha cidade é ${data.city}. Quero continuar meu atendimento. Referência: ${received.reference}.`;
-   return res.status(200).json({reference:received.reference,whatsappUrl:'https://wa.me/5516992558810?text='+encodeURIComponent(text)});
+   return res.status(200).json({reference:received.reference,whatsappUrl:'https://wa.me/5516991687977?text='+encodeURIComponent(text)});
   }catch{return send(503,'Não foi possível confirmar o recebimento. Tente novamente.');}
  };
 }

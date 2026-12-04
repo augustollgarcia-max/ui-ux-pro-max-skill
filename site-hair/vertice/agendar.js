@@ -9,7 +9,7 @@
   'use strict';
   var w = window, d = document;
   if (w.__vxAgendar) return; w.__vxAgendar = 1;
-  var WHATS = '5516992558810';
+  var WHATS = '5516991687977';
   var ASSUNTOS = {
     assessoria:  { nome: 'Vértice Assessoria', pagina: '/vertice/agendar/assessoria' },
     barber:      { nome: 'HAIR Business Barber', pagina: '/vertice/agendar/barber' },

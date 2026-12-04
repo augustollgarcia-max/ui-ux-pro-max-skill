@@ -44,7 +44,7 @@
     return [...selected].slice(0,14);
   }
   function officialUrl(value){
-    try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='wa.me'&&!u.port&&!u.username&&!u.password&&u.pathname==='/5516992558810'&&!u.hash&&[...u.searchParams.keys()].every(k=>k==='text')&&u.href.length<=4000?u.href:null;}catch{return null;}
+    try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='wa.me'&&!u.port&&!u.username&&!u.password&&u.pathname==='/5516991687977'&&!u.hash&&[...u.searchParams.keys()].every(k=>k==='text')&&u.href.length<=4000?u.href:null;}catch{return null;}
   }
   function stopPending(){version++;controller?.abort();controller=null;submit.disabled=false;}
   function cities(){

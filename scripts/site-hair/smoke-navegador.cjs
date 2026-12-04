@@ -18,7 +18,7 @@ const SITE = process.env.SITE_HAIR_DIR || path.join(__dirname, "..", "..", "site
 const TIPOS = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript",
   ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp",
   ".woff2": "font/woff2", ".json": "application/json", ".mp3": "audio/mpeg" };
-const WA = "https://wa.me/5516992558810";
+const WA = "https://wa.me/5516991687977";
 
 function servidor() {
   return new Promise((ok) => {

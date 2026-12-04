@@ -56,7 +56,7 @@ const srv=http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]
   await p.locator('[data-hair-cookies]').click();await p.locator('#hair-consent [data-c="0"]').click();
   const fb=await p.evaluate(()=>window.__fb.filter(a=>a[0]==='consent').map(a=>a[1]));
   ok(fb.includes('revoke'),'revogar: Pixel recebe consent revoke');
-  await p.evaluate(()=>{const a=document.createElement('a');a.href='https://wa.me/5516992558810';document.body.appendChild(a);a.addEventListener('click',e=>e.preventDefault());a.click()});await p.waitForTimeout(800);
+  await p.evaluate(()=>{const a=document.createElement('a');a.href='https://wa.me/5516991687977';document.body.appendChild(a);a.addEventListener('click',e=>e.preventDefault());a.click()});await p.waitForTimeout(800);
   ok(net.filter(u=>u.includes('facebook.com/tr')).length===n0&&capi.length===c0,'revogar: clique no WhatsApp não gera mais evento');
   await c.close();}
  await b.close();srv.close();console.log(falhas?'FALHOU '+falhas:'TUDO OK');process.exit(falhas?1:0);});

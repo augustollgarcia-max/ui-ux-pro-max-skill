@@ -32,7 +32,7 @@ button{border:0;border-radius:10px;padding:16px;background:var(--gold);font:800 
 <p class="error" role="alert" id="error">Confira o telefone e preencha os campos obrigatórios.</p><button type="submit">Continuar pelo WhatsApp →</button>
 <div id="confirmation" role="status">O WhatsApp foi aberto. Envie a mensagem para completar seu interesse. A participação será confirmada apenas após contato da equipe.</div>
 </form>
-</main><footer>HAIR Academia da Beleza • Ribeirão Preto/SP • Atendimento via WhatsApp <a href="https://wa.me/5516992558810"> (16) 99255-8810</a></footer>
+</main><footer>HAIR Academia da Beleza • Ribeirão Preto/SP • Atendimento via WhatsApp <a href="https://wa.me/5516991687977"> (16) 99168-7977</a></footer>
 <script>
 (function(){
 const form=document.getElementById('lead-form'),select=document.getElementById('academy'),error=document.getElementById('error');
@@ -45,7 +45,7 @@ const origin=new URLSearchParams(location.search).get('utm_source')||'site';
 const msg=['Olá, HAIR! Quero participar da seleção de modelos para workshop.','Nome: '+name,'WhatsApp: +55'+digits,'Educador: '+edu,'Disponibilidade: '+document.getElementById('availability').value,'Origem: '+origin.slice(0,40),'Autorizo contato sobre esta inscrição.','Novidades de cursos: '+(document.getElementById('marketing').checked?'Sim':'Não')].join('\n');
 document.getElementById('confirmation').style.display='block';
 if(window.hairContact)window.hairContact({content_name:'Formulário de modelos',content_category:'barbearia',academy:({lan:'LAN',kenny:'WOLF',gustavo:'ROSATTI',sharper:'SHARPER'})[select.value]||''});
-window.location.href='https://wa.me/5516992558810?text='+encodeURIComponent(msg);
+window.location.href='https://wa.me/5516991687977?text='+encodeURIComponent(msg);
 });
 })();
 </script></body></html>

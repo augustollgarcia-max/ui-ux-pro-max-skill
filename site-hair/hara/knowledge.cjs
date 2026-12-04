@@ -1,6 +1,6 @@
 // Base pública verificada no site HAIR em 08/11/2026. Sem valores comerciais.
 const base='https://www.hairacademiadabeleza.com.br';
-const contact='https://wa.me/5516992558810?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20HAIR%20e%20quero%20continuar%20meu%20atendimento.';
+const contact='https://wa.me/5516991687977?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20HAIR%20e%20quero%20continuar%20meu%20atendimento.';
 const PRICE_REPLY='Como os valores alteram de acordo com as promoções e campanhas, eu vou te direcionar direto para o WhatsApp da HAIR. Toque em “Continuar no WhatsApp” para falar com a nossa equipe.';
 const priceTerms=/\b(valor(?:es)?|preco(?:s)?|bolsa|cupom|cashback|financiamento|taxa|cifrao|cust[ao](?:r|m)?|investimento|mensalidade|desconto|promocoes|promocao|campanha|parcel(?:a|as|amento)|pagamento|boleto|reais|dinheiro|barato|caro|orcamento|tabela|gratis|gratuit\w*)\b|r\s*\$|quanto\s+(?:custa|fica|pago|pagar|sai|e\s+(?:o\s+)?curso)/;
 function normalize(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
@@ -19,7 +19,7 @@ const basicTopics=[
  {id:'carreira',terms:/emprego|trabalho|carreira|work|mercado|profissiona|instagram|portfolio/,text:'A HAIR apresenta direção de carreira, suporte pós-curso e construção da presença profissional do aluno. O Conexão Work conecta a formação a oportunidades em salões e barbearias. É encaminhamento para o mercado, sem promessa de emprego ou de renda.',path:'/business/apps'},
  {id:'assessoria',terms:/assessoria|escola|educador|professor|abrir academia|vertice/,text:'A assessoria HAIR Business para escolas e educadores reúne captação de alunos, posicionamento, direção pedagógica, tecnologia do aluno, experiência prática e conexão com o mercado. A equipe explica o modelo adequado à academia parceira pelo WhatsApp.',path:'/business/assessoria'},
  {id:'aluno',terms:/aluno|login|senha|nota|presenca|certificado|administr|sessao|token/,text:'Este é o atendimento público da HARA. Não consulto notas, presença, pagamentos ou dados de alunos. Para sua área pessoal, use o Conexão Hair pelo acesso de aluno do site. Para suporte de acesso, fale com a equipe oficial.',path:'/business/apps'},
- {id:'contato',terms:/contato|whats|telefone|comercial|humano|atendente/,text:'O WhatsApp oficial da HAIR Academia é (16) 99255-8810. Continue pelo botão abaixo para falar com a equipe. O envio da mensagem no WhatsApp será confirmado por você.',path:'/llms.txt'}
+ {id:'contato',terms:/contato|whats|telefone|comercial|humano|atendente/,text:'O WhatsApp oficial da HAIR Academia é (16) 99168-7977. Continue pelo botão abaixo para falar com a equipe. O envio da mensagem no WhatsApp será confirmado por você.',path:'/llms.txt'}
 ];
 const expanded=require('./public-cards.json').cards.map(c=>({...c,terms:new RegExp(c.signals)}));
 const topics=[...expanded,...basicTopics];

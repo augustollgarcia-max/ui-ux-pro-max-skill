@@ -18,7 +18,7 @@ await p.reload({waitUntil:'load'});await p.click('#cats .chip[data-v="favoritos"
 await p.click('#cats .chip[data-v="todos"]');
 const aberta=()=>p.evaluate(()=>!document.getElementById('lb').hidden);
 await p.click('.card:nth-child(3) .abrir');ok(await aberta(),'janela do corte abre');
-const t1=await p.textContent('#lbTitulo');const href=await p.getAttribute('#lbQuero','href');ok(href.startsWith('https://wa.me/5516992558810')&&decodeURIComponent(href).includes(t1),'WhatsApp com o nome do corte: '+t1);
+const t1=await p.textContent('#lbTitulo');const href=await p.getAttribute('#lbQuero','href');ok(href.startsWith('https://wa.me/5516991687977')&&decodeURIComponent(href).includes(t1),'WhatsApp com o nome do corte: '+t1);
 await p.click('#lbProx');ok((await p.textContent('#lbTitulo'))!==t1,'próximo corte');
 await p.screenshot({path:(process.env.SHOTS||'/tmp')+'/cat-janela.png'});
 await p.goBack();await p.waitForTimeout(400);ok(!(await aberta())&&p.url().includes('catalogo'),'voltar (gesto) fecha a janela e fica no catálogo');
@@ -28,7 +28,7 @@ await p.click('.lb-x');
 const fs=await p.$eval('#q',e=>getComputedStyle(e).fontSize);ok(parseFloat(fs)>=16,'campo de busca com fonte '+fs+' (sem zoom no iPhone)');
 const alvo=await p.$eval('.fav',e=>{const r=e.getBoundingClientRect();return Math.min(r.width,r.height)});ok(alvo>=44,'botão favorito com '+alvo+'px');
 await p.goto(U,{waitUntil:'load'});await p.waitForTimeout(400);
-const gi=await p.$$eval('.gi',l=>[l.length,l.filter(e=>e.dataset.corte).length,l.filter(e=>e.tagName==='A'&&/wa\.me\/5516992558810/.test(e.href)).length]);
+const gi=await p.$$eval('.gi',l=>[l.length,l.filter(e=>e.dataset.corte).length,l.filter(e=>e.tagName==='A'&&/wa\.me\/5516991687977/.test(e.href)).length]);
 ok(gi[0]>=30&&gi[1]>=12&&gi[0]===gi[1]+gi[2],'guia de estilos: '+gi[0]+' estilos, '+gi[1]+' com foto HAIR, '+gi[2]+' pedem foto no WhatsApp comercial');
 ok(await p.$$eval('#guia img',l=>l.length)===0,'guia sem nenhuma imagem de terceiros');
 await p.click('#q');await p.keyboard.type('zzz');await p.waitForTimeout(250);await p.click('.gi[data-corte="mullet-taper"]');await p.waitForTimeout(300);
